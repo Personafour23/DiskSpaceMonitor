@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager & Xcode builds
+/.build
+/Packages
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.dSYM/
+*.dSYM.zip
+
+# Generated app bundles and release archives
+DiskSpaceMonitor.app/
+DiskSpaceMonitor.zip
+
+# Local tooling / secrets
+.netrc
+.obsidian/

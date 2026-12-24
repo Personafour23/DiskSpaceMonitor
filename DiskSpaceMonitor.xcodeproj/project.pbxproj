@@ -1,0 +1,564 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0100010000000000000011 /* Sources/DiskMonitorCore/Models/HardwareThermalMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0100010000000000000001 /* Sources/DiskMonitorCore/Models/HardwareThermalMetrics.swift */; };
+		AA0100010000000000000021 /* Sources/DiskMonitorCore/Models/HardwareThermalMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0100010000000000000001 /* Sources/DiskMonitorCore/Models/HardwareThermalMetrics.swift */; };
+		AA0100020000000000000012 /* Sources/DiskMonitorCore/Services/HardwareThermalService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0100020000000000000002 /* Sources/DiskMonitorCore/Services/HardwareThermalService.swift */; };
+		AA0100020000000000000022 /* Sources/DiskMonitorCore/Services/HardwareThermalService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0100020000000000000002 /* Sources/DiskMonitorCore/Services/HardwareThermalService.swift */; };
+		AA0100030000000000000013 /* Sources/DiskMonitorCore/Services/LaunchAtLoginManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0100030000000000000003 /* Sources/DiskMonitorCore/Services/LaunchAtLoginManager.swift */; };
+		AA0100040000000000000014 /* Sources/DiskMonitorCore/Services/SystemNotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0100040000000000000004 /* Sources/DiskMonitorCore/Services/SystemNotificationManager.swift */; };
+		AA0100050000000000000015 /* Sources/DiskMonitorCore/Services/TrashSizeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0100050000000000000005 /* Sources/DiskMonitorCore/Services/TrashSizeService.swift */; };
+		146E748AD3B403257C4A7EDA /* Sources/DiskMonitorCore/Models/VolumeType.swift in Sources */ = {isa = PBXBuildFile; fileRef = D14F285D5F2979F67B95683F /* Sources/DiskMonitorCore/Models/VolumeType.swift */; };
+		1DB21AA8F48423FD673B4203 /* Sources/DiskMonitorCore/Services/DiskMonitoringServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = D903E9DD2EB511A25FBC7141 /* Sources/DiskMonitorCore/Services/DiskMonitoringServiceProtocol.swift */; };
+		1EACC9C5A258171003616857 /* Sources/DiskMonitorCore/Services/DiskMonitoringServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = D903E9DD2EB511A25FBC7141 /* Sources/DiskMonitorCore/Services/DiskMonitoringServiceProtocol.swift */; };
+		229795E310FB3DB723B4772D /* Sources/DiskSpaceWidgetExtension/DiskSpaceWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38A91123A868AA6D55BC955E /* Sources/DiskSpaceWidgetExtension/DiskSpaceWidget.swift */; };
+		2C8B8B54E3F9B63043565A4F /* Sources/DiskSpaceMonitor/App/DesktopWidgetWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A3811A7F6C7A25887F3C96 /* Sources/DiskSpaceMonitor/App/DesktopWidgetWindowController.swift */; };
+		31488338784A68105DD2841B /* Sources/DiskSpaceMonitor/Views/MenuBarPopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEDEFE56ADED54549B5C4015 /* Sources/DiskSpaceMonitor/Views/MenuBarPopupView.swift */; };
+		3379C9CBC95B41C701E389E0 /* Sources/DiskSpaceMonitor/Resources/AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = DF88315639C5A10813B8E42D /* Sources/DiskSpaceMonitor/Resources/AppIcon.icns */; };
+		378575103786674D0B0465C8 /* DiskSpaceWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AEECF89DAE3DA119DFD01350 /* DiskSpaceWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		54CDCF47E85288ABCF42DE3B /* Sources/DiskSpaceMonitor/ViewModels/DiskMonitorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A9311D06B35CFEDDDE016E /* Sources/DiskSpaceMonitor/ViewModels/DiskMonitorViewModel.swift */; };
+		5BB1800097BBE53640D4F3BE /* Sources/DiskSpaceMonitor/Views/Components/StorageBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DF002A850DF34707805EE4B /* Sources/DiskSpaceMonitor/Views/Components/StorageBarView.swift */; };
+		5C6749DBB51A8ACAC3084508 /* Sources/DiskSpaceMonitor/Views/DiskListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72364562C14A89B963006B97 /* Sources/DiskSpaceMonitor/Views/DiskListView.swift */; };
+		5E750EE27CCB4A94686B1FFB /* Sources/DiskSpaceMonitor/Views/Components/VolumeRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B774537FF5BC22B814B30F12 /* Sources/DiskSpaceMonitor/Views/Components/VolumeRowView.swift */; };
+		622422D7AE369E597BF0D425 /* Sources/DiskMonitorCore/Models/VolumeCapacity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DE64810B7961203E06A9259 /* Sources/DiskMonitorCore/Models/VolumeCapacity.swift */; };
+		835FFD4EE566C31F8509A1E5 /* Sources/DiskMonitorCore/Services/SystemDiskMonitoringService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E422F4578E022E43EAE7783 /* Sources/DiskMonitorCore/Services/SystemDiskMonitoringService.swift */; };
+		8CF9D3340A6E280E01823383 /* Sources/DiskSpaceWidgetExtension/Views/DiskWidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42ED858C3DFE743F4C9B2881 /* Sources/DiskSpaceWidgetExtension/Views/DiskWidgetViews.swift */; };
+		A044D78473213F86E0399CEF /* Sources/DiskSpaceMonitor/Views/DesktopWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD010E022646AE83D9F4C22A /* Sources/DiskSpaceMonitor/Views/DesktopWidgetView.swift */; };
+		A6CB2D7A070A16314F0D9B3D /* Sources/DiskSpaceWidgetExtension/DiskTimelineProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C12ECDD91E4333BFB813D35 /* Sources/DiskSpaceWidgetExtension/DiskTimelineProvider.swift */; };
+		A752438F930401202A1B7089 /* Sources/DiskMonitorCore/Models/DiskWarningLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10523F1022961FDC11049249 /* Sources/DiskMonitorCore/Models/DiskWarningLevel.swift */; };
+		ABD86F42B4FF8B10C22F47DC /* Sources/DiskMonitorCore/Models/DiskWarningLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10523F1022961FDC11049249 /* Sources/DiskMonitorCore/Models/DiskWarningLevel.swift */; };
+		B060596F4B5D230053956919 /* Sources/DiskSpaceWidgetExtension/DiskWidgetEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6D6431F9D0A0081129A3FDE /* Sources/DiskSpaceWidgetExtension/DiskWidgetEntry.swift */; };
+		B527978A6EC6E2E25DA41E4B /* Sources/DiskMonitorCore/Formatters/DiskSpaceFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 383DDF0E24D8A64ECB6DFC5E /* Sources/DiskMonitorCore/Formatters/DiskSpaceFormatter.swift */; };
+		B835D83E6697C269A49FFC8A /* Sources/DiskMonitorCore/Models/VolumeType.swift in Sources */ = {isa = PBXBuildFile; fileRef = D14F285D5F2979F67B95683F /* Sources/DiskMonitorCore/Models/VolumeType.swift */; };
+		BA063C3743636D9911E74BA2 /* Sources/DiskMonitorCore/Models/DiskVolume.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA5FED4A12D5338A5CB94382 /* Sources/DiskMonitorCore/Models/DiskVolume.swift */; };
+		C814083730BE446683183CB6 /* Sources/DiskMonitorCore/Models/DiskVolume.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA5FED4A12D5338A5CB94382 /* Sources/DiskMonitorCore/Models/DiskVolume.swift */; };
+		F13A80751504498D65A3CA72 /* Sources/DiskSpaceMonitor/App/DiskSpaceMonitorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3BD82A6BCA2A85B91908978 /* Sources/DiskSpaceMonitor/App/DiskSpaceMonitorApp.swift */; };
+		F39712DB60AA660A758C87B7 /* Sources/DiskMonitorCore/Formatters/DiskSpaceFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 383DDF0E24D8A64ECB6DFC5E /* Sources/DiskMonitorCore/Formatters/DiskSpaceFormatter.swift */; };
+		F9E6EBEB05D4610EA84B2B64 /* Sources/DiskMonitorCore/Models/VolumeCapacity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DE64810B7961203E06A9259 /* Sources/DiskMonitorCore/Models/VolumeCapacity.swift */; };
+		FE0034E18B1A391D83439DFD /* Sources/DiskMonitorCore/Services/SystemDiskMonitoringService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E422F4578E022E43EAE7783 /* Sources/DiskMonitorCore/Services/SystemDiskMonitoringService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EAC7B1D8DB66779087C587D3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1781F676DEDF5767F3243DB0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CCFF9288EFE114F90295A89D;
+			remoteInfo = DiskSpaceWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F2B44AA4F7C0E106A34089F3 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				378575103786674D0B0465C8 /* DiskSpaceWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		AA0100010000000000000001 /* Sources/DiskMonitorCore/Models/HardwareThermalMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskMonitorCore/Models/HardwareThermalMetrics.swift; sourceTree = "<group>"; };
+		AA0100020000000000000002 /* Sources/DiskMonitorCore/Services/HardwareThermalService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskMonitorCore/Services/HardwareThermalService.swift; sourceTree = "<group>"; };
+		AA0100030000000000000003 /* Sources/DiskMonitorCore/Services/LaunchAtLoginManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskMonitorCore/Services/LaunchAtLoginManager.swift; sourceTree = "<group>"; };
+		AA0100040000000000000004 /* Sources/DiskMonitorCore/Services/SystemNotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskMonitorCore/Services/SystemNotificationManager.swift; sourceTree = "<group>"; };
+		AA0100050000000000000005 /* Sources/DiskMonitorCore/Services/TrashSizeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskMonitorCore/Services/TrashSizeService.swift; sourceTree = "<group>"; };
+		10523F1022961FDC11049249 /* Sources/DiskMonitorCore/Models/DiskWarningLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskMonitorCore/Models/DiskWarningLevel.swift; sourceTree = "<group>"; };
+		12DBD3B1044731B8C35C4B03 /* DiskSpaceMonitor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DiskSpaceMonitor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1916C4AA783BF26C8D9D05E0 /* Sources/DiskSpaceWidgetExtension/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Sources/DiskSpaceWidgetExtension/Info.plist; sourceTree = "<group>"; };
+		383DDF0E24D8A64ECB6DFC5E /* Sources/DiskMonitorCore/Formatters/DiskSpaceFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskMonitorCore/Formatters/DiskSpaceFormatter.swift; sourceTree = "<group>"; };
+		38A91123A868AA6D55BC955E /* Sources/DiskSpaceWidgetExtension/DiskSpaceWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskSpaceWidgetExtension/DiskSpaceWidget.swift; sourceTree = "<group>"; };
+		42ED858C3DFE743F4C9B2881 /* Sources/DiskSpaceWidgetExtension/Views/DiskWidgetViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskSpaceWidgetExtension/Views/DiskWidgetViews.swift; sourceTree = "<group>"; };
+		468A6BAC4709F8EACA8CCF6A /* Sources/DiskSpaceMonitor/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Sources/DiskSpaceMonitor/Info.plist; sourceTree = "<group>"; };
+		72364562C14A89B963006B97 /* Sources/DiskSpaceMonitor/Views/DiskListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskSpaceMonitor/Views/DiskListView.swift; sourceTree = "<group>"; };
+		7F8ED0CA0D75D56042E35B63 /* DiskSpaceWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DiskSpaceWidgetExtension.entitlements; sourceTree = "<group>"; };
+		8C12ECDD91E4333BFB813D35 /* Sources/DiskSpaceWidgetExtension/DiskTimelineProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskSpaceWidgetExtension/DiskTimelineProvider.swift; sourceTree = "<group>"; };
+		8DE64810B7961203E06A9259 /* Sources/DiskMonitorCore/Models/VolumeCapacity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskMonitorCore/Models/VolumeCapacity.swift; sourceTree = "<group>"; };
+		8DF002A850DF34707805EE4B /* Sources/DiskSpaceMonitor/Views/Components/StorageBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskSpaceMonitor/Views/Components/StorageBarView.swift; sourceTree = "<group>"; };
+		9E422F4578E022E43EAE7783 /* Sources/DiskMonitorCore/Services/SystemDiskMonitoringService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskMonitorCore/Services/SystemDiskMonitoringService.swift; sourceTree = "<group>"; };
+		AD010E022646AE83D9F4C22A /* Sources/DiskSpaceMonitor/Views/DesktopWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskSpaceMonitor/Views/DesktopWidgetView.swift; sourceTree = "<group>"; };
+		AEECF89DAE3DA119DFD01350 /* DiskSpaceWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DiskSpaceWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0A9311D06B35CFEDDDE016E /* Sources/DiskSpaceMonitor/ViewModels/DiskMonitorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskSpaceMonitor/ViewModels/DiskMonitorViewModel.swift; sourceTree = "<group>"; };
+		B3BD82A6BCA2A85B91908978 /* Sources/DiskSpaceMonitor/App/DiskSpaceMonitorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskSpaceMonitor/App/DiskSpaceMonitorApp.swift; sourceTree = "<group>"; };
+		B774537FF5BC22B814B30F12 /* Sources/DiskSpaceMonitor/Views/Components/VolumeRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskSpaceMonitor/Views/Components/VolumeRowView.swift; sourceTree = "<group>"; };
+		D14F285D5F2979F67B95683F /* Sources/DiskMonitorCore/Models/VolumeType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskMonitorCore/Models/VolumeType.swift; sourceTree = "<group>"; };
+		D6D6431F9D0A0081129A3FDE /* Sources/DiskSpaceWidgetExtension/DiskWidgetEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskSpaceWidgetExtension/DiskWidgetEntry.swift; sourceTree = "<group>"; };
+		D903E9DD2EB511A25FBC7141 /* Sources/DiskMonitorCore/Services/DiskMonitoringServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskMonitorCore/Services/DiskMonitoringServiceProtocol.swift; sourceTree = "<group>"; };
+		DA5FED4A12D5338A5CB94382 /* Sources/DiskMonitorCore/Models/DiskVolume.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskMonitorCore/Models/DiskVolume.swift; sourceTree = "<group>"; };
+		DF88315639C5A10813B8E42D /* Sources/DiskSpaceMonitor/Resources/AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = Sources/DiskSpaceMonitor/Resources/AppIcon.icns; sourceTree = "<group>"; };
+		EEDEFE56ADED54549B5C4015 /* Sources/DiskSpaceMonitor/Views/MenuBarPopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskSpaceMonitor/Views/MenuBarPopupView.swift; sourceTree = "<group>"; };
+		F0A3811A7F6C7A25887F3C96 /* Sources/DiskSpaceMonitor/App/DesktopWidgetWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/DiskSpaceMonitor/App/DesktopWidgetWindowController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C9CA6152344BFED51168D765 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF78FBA19F7BE82BD63365D3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A85897F1A32FE9B91C081CD = {
+			isa = PBXGroup;
+			children = (
+				AA0100010000000000000001 /* Sources/DiskMonitorCore/Models/HardwareThermalMetrics.swift */,
+				AA0100020000000000000002 /* Sources/DiskMonitorCore/Services/HardwareThermalService.swift */,
+				AA0100030000000000000003 /* Sources/DiskMonitorCore/Services/LaunchAtLoginManager.swift */,
+				AA0100040000000000000004 /* Sources/DiskMonitorCore/Services/SystemNotificationManager.swift */,
+				AA0100050000000000000005 /* Sources/DiskMonitorCore/Services/TrashSizeService.swift */,
+				383DDF0E24D8A64ECB6DFC5E /* Sources/DiskMonitorCore/Formatters/DiskSpaceFormatter.swift */,
+				D14F285D5F2979F67B95683F /* Sources/DiskMonitorCore/Models/VolumeType.swift */,
+				8DE64810B7961203E06A9259 /* Sources/DiskMonitorCore/Models/VolumeCapacity.swift */,
+				10523F1022961FDC11049249 /* Sources/DiskMonitorCore/Models/DiskWarningLevel.swift */,
+				DA5FED4A12D5338A5CB94382 /* Sources/DiskMonitorCore/Models/DiskVolume.swift */,
+				9E422F4578E022E43EAE7783 /* Sources/DiskMonitorCore/Services/SystemDiskMonitoringService.swift */,
+				D903E9DD2EB511A25FBC7141 /* Sources/DiskMonitorCore/Services/DiskMonitoringServiceProtocol.swift */,
+				B0A9311D06B35CFEDDDE016E /* Sources/DiskSpaceMonitor/ViewModels/DiskMonitorViewModel.swift */,
+				F0A3811A7F6C7A25887F3C96 /* Sources/DiskSpaceMonitor/App/DesktopWidgetWindowController.swift */,
+				B3BD82A6BCA2A85B91908978 /* Sources/DiskSpaceMonitor/App/DiskSpaceMonitorApp.swift */,
+				72364562C14A89B963006B97 /* Sources/DiskSpaceMonitor/Views/DiskListView.swift */,
+				AD010E022646AE83D9F4C22A /* Sources/DiskSpaceMonitor/Views/DesktopWidgetView.swift */,
+				8DF002A850DF34707805EE4B /* Sources/DiskSpaceMonitor/Views/Components/StorageBarView.swift */,
+				B774537FF5BC22B814B30F12 /* Sources/DiskSpaceMonitor/Views/Components/VolumeRowView.swift */,
+				EEDEFE56ADED54549B5C4015 /* Sources/DiskSpaceMonitor/Views/MenuBarPopupView.swift */,
+				D6D6431F9D0A0081129A3FDE /* Sources/DiskSpaceWidgetExtension/DiskWidgetEntry.swift */,
+				38A91123A868AA6D55BC955E /* Sources/DiskSpaceWidgetExtension/DiskSpaceWidget.swift */,
+				8C12ECDD91E4333BFB813D35 /* Sources/DiskSpaceWidgetExtension/DiskTimelineProvider.swift */,
+				42ED858C3DFE743F4C9B2881 /* Sources/DiskSpaceWidgetExtension/Views/DiskWidgetViews.swift */,
+				DF88315639C5A10813B8E42D /* Sources/DiskSpaceMonitor/Resources/AppIcon.icns */,
+				7F8ED0CA0D75D56042E35B63 /* DiskSpaceWidgetExtension.entitlements */,
+				468A6BAC4709F8EACA8CCF6A /* Sources/DiskSpaceMonitor/Info.plist */,
+				1916C4AA783BF26C8D9D05E0 /* Sources/DiskSpaceWidgetExtension/Info.plist */,
+				B88D7E26791946AEFDCC8BB7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B88D7E26791946AEFDCC8BB7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				12DBD3B1044731B8C35C4B03 /* DiskSpaceMonitor.app */,
+				AEECF89DAE3DA119DFD01350 /* DiskSpaceWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A1D1B958922F39EFB59FFBA /* DiskSpaceMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2C4B788993A82B2CBCC8063A /* Build configuration list for PBXNativeTarget "DiskSpaceMonitor" */;
+			buildPhases = (
+				8DAE9C34C85542F9903EEFA4 /* Sources */,
+				C9CA6152344BFED51168D765 /* Frameworks */,
+				214EAFDDECD4447341A419D4 /* Resources */,
+				F2B44AA4F7C0E106A34089F3 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3CA135995A75A5945B5AE641 /* PBXTargetDependency */,
+			);
+			name = DiskSpaceMonitor;
+			productName = DiskSpaceMonitor;
+			productReference = 12DBD3B1044731B8C35C4B03 /* DiskSpaceMonitor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CCFF9288EFE114F90295A89D /* DiskSpaceWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 249F3B2FC2C767E82B9C3632 /* Build configuration list for PBXNativeTarget "DiskSpaceWidgetExtension" */;
+			buildPhases = (
+				07FF3B867E024A1DB0E84A58 /* Sources */,
+				DF78FBA19F7BE82BD63365D3 /* Frameworks */,
+				CCD8ABDF5D6917A3F0F7F41A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DiskSpaceWidgetExtension;
+			productName = DiskSpaceWidgetExtension;
+			productReference = AEECF89DAE3DA119DFD01350 /* DiskSpaceWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1781F676DEDF5767F3243DB0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2710;
+				TargetAttributes = {
+					0A1D1B958922F39EFB59FFBA = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					CCFF9288EFE114F90295A89D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 41041A4D2F8DA3B355357F56 /* Build configuration list for PBXProject "DiskSpaceMonitor" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ru,
+				Base,
+			);
+			mainGroup = 0A85897F1A32FE9B91C081CD;
+			productRefGroup = B88D7E26791946AEFDCC8BB7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0A1D1B958922F39EFB59FFBA /* DiskSpaceMonitor */,
+				CCFF9288EFE114F90295A89D /* DiskSpaceWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		214EAFDDECD4447341A419D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3379C9CBC95B41C701E389E0 /* Sources/DiskSpaceMonitor/Resources/AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CCD8ABDF5D6917A3F0F7F41A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		07FF3B867E024A1DB0E84A58 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0100010000000000000021 /* Sources/DiskMonitorCore/Models/HardwareThermalMetrics.swift in Sources */,
+				AA0100020000000000000022 /* Sources/DiskMonitorCore/Services/HardwareThermalService.swift in Sources */,
+				B527978A6EC6E2E25DA41E4B /* Sources/DiskMonitorCore/Formatters/DiskSpaceFormatter.swift in Sources */,
+				146E748AD3B403257C4A7EDA /* Sources/DiskMonitorCore/Models/VolumeType.swift in Sources */,
+				F9E6EBEB05D4610EA84B2B64 /* Sources/DiskMonitorCore/Models/VolumeCapacity.swift in Sources */,
+				ABD86F42B4FF8B10C22F47DC /* Sources/DiskMonitorCore/Models/DiskWarningLevel.swift in Sources */,
+				BA063C3743636D9911E74BA2 /* Sources/DiskMonitorCore/Models/DiskVolume.swift in Sources */,
+				835FFD4EE566C31F8509A1E5 /* Sources/DiskMonitorCore/Services/SystemDiskMonitoringService.swift in Sources */,
+				1EACC9C5A258171003616857 /* Sources/DiskMonitorCore/Services/DiskMonitoringServiceProtocol.swift in Sources */,
+				B060596F4B5D230053956919 /* Sources/DiskSpaceWidgetExtension/DiskWidgetEntry.swift in Sources */,
+				229795E310FB3DB723B4772D /* Sources/DiskSpaceWidgetExtension/DiskSpaceWidget.swift in Sources */,
+				A6CB2D7A070A16314F0D9B3D /* Sources/DiskSpaceWidgetExtension/DiskTimelineProvider.swift in Sources */,
+				8CF9D3340A6E280E01823383 /* Sources/DiskSpaceWidgetExtension/Views/DiskWidgetViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8DAE9C34C85542F9903EEFA4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0100010000000000000011 /* Sources/DiskMonitorCore/Models/HardwareThermalMetrics.swift in Sources */,
+				AA0100020000000000000012 /* Sources/DiskMonitorCore/Services/HardwareThermalService.swift in Sources */,
+				AA0100030000000000000013 /* Sources/DiskMonitorCore/Services/LaunchAtLoginManager.swift in Sources */,
+				AA0100040000000000000014 /* Sources/DiskMonitorCore/Services/SystemNotificationManager.swift in Sources */,
+				AA0100050000000000000015 /* Sources/DiskMonitorCore/Services/TrashSizeService.swift in Sources */,
+				F39712DB60AA660A758C87B7 /* Sources/DiskMonitorCore/Formatters/DiskSpaceFormatter.swift in Sources */,
+				B835D83E6697C269A49FFC8A /* Sources/DiskMonitorCore/Models/VolumeType.swift in Sources */,
+				622422D7AE369E597BF0D425 /* Sources/DiskMonitorCore/Models/VolumeCapacity.swift in Sources */,
+				A752438F930401202A1B7089 /* Sources/DiskMonitorCore/Models/DiskWarningLevel.swift in Sources */,
+				C814083730BE446683183CB6 /* Sources/DiskMonitorCore/Models/DiskVolume.swift in Sources */,
+				FE0034E18B1A391D83439DFD /* Sources/DiskMonitorCore/Services/SystemDiskMonitoringService.swift in Sources */,
+				1DB21AA8F48423FD673B4203 /* Sources/DiskMonitorCore/Services/DiskMonitoringServiceProtocol.swift in Sources */,
+				54CDCF47E85288ABCF42DE3B /* Sources/DiskSpaceMonitor/ViewModels/DiskMonitorViewModel.swift in Sources */,
+				2C8B8B54E3F9B63043565A4F /* Sources/DiskSpaceMonitor/App/DesktopWidgetWindowController.swift in Sources */,
+				F13A80751504498D65A3CA72 /* Sources/DiskSpaceMonitor/App/DiskSpaceMonitorApp.swift in Sources */,
+				5C6749DBB51A8ACAC3084508 /* Sources/DiskSpaceMonitor/Views/DiskListView.swift in Sources */,
+				A044D78473213F86E0399CEF /* Sources/DiskSpaceMonitor/Views/DesktopWidgetView.swift in Sources */,
+				5BB1800097BBE53640D4F3BE /* Sources/DiskSpaceMonitor/Views/Components/StorageBarView.swift in Sources */,
+				5E750EE27CCB4A94686B1FFB /* Sources/DiskSpaceMonitor/Views/Components/VolumeRowView.swift in Sources */,
+				31488338784A68105DD2841B /* Sources/DiskSpaceMonitor/Views/MenuBarPopupView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3CA135995A75A5945B5AE641 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CCFF9288EFE114F90295A89D /* DiskSpaceWidgetExtension */;
+			targetProxy = EAC7B1D8DB66779087C587D3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		15C7B59D4DD1A6EECFB95A87 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/DiskSpaceMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rafael.DiskSpaceMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2C16196D1F19B83E4AC8D63B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/DiskSpaceMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rafael.DiskSpaceMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		5553174FA493EC616036F50F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		633FDA86EFBFD9135875FE01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DiskSpaceWidgetExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/DiskSpaceWidgetExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rafael.DiskSpaceMonitor.DiskSpaceWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9B00FD2DA992A02487F247DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AFAC40B5BEF6143DF564A188 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DiskSpaceWidgetExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/DiskSpaceWidgetExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rafael.DiskSpaceMonitor.DiskSpaceWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		249F3B2FC2C767E82B9C3632 /* Build configuration list for PBXNativeTarget "DiskSpaceWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				633FDA86EFBFD9135875FE01 /* Debug */,
+				AFAC40B5BEF6143DF564A188 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2C4B788993A82B2CBCC8063A /* Build configuration list for PBXNativeTarget "DiskSpaceMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15C7B59D4DD1A6EECFB95A87 /* Debug */,
+				2C16196D1F19B83E4AC8D63B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		41041A4D2F8DA3B355357F56 /* Build configuration list for PBXProject "DiskSpaceMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5553174FA493EC616036F50F /* Debug */,
+				9B00FD2DA992A02487F247DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1781F676DEDF5767F3243DB0 /* Project object */;
+}
